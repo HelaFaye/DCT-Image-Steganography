@@ -72,5 +72,6 @@ This is a Python image-steganography project using JPEG/DCT AC-coefficient manip
 - Keep the report's claims aligned with measured implementation behavior, and preserve attribution for reused algorithms or source files.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `MasonEdgar/DCT-Image-Steganography`.
 
 Verify the true parent/source repository and any reused JPEG/DCT implementation or paper before changing the algorithm. Keep the project's report consistent with source code and measured results.
